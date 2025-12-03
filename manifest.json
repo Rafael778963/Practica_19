@@ -1,0 +1,16 @@
+{
+    "name": "Sistema de Rutas - Elena",
+    "short_name": "Rutas Elena",
+    "description": "Sistema de planificación de rutas y gestión de clientes",
+    "start_url": "/index.html",
+    "theme_color": "#2563eb",
+    "background_color": "#e0f2fe",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "./img/GiraSol.jpg",
+            "sizes": "192x192",
+            "type": "image/jpeg"
+        }
+    ]
+}
